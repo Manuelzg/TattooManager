@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diseños | TattooManager</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>TattooManager</h1>
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="clientes.html">Clientes</a>
+        <a href="citas.html">Citas</a>
+        <a href="disenos.html">Diseños</a>
+    </nav>
+    <a href="index.html" class="btn btn-outline">Salir</a>
+</header>
+
+<main>
+    <section class="page-header">
+        <h2>Galería de diseños</h2>
+        <p>Registra tus ideas, referencias y proyectos de tatuaje.</p>
+    </section>
+
+    <section class="stats-grid">
+        <article class="stat-card">
+            <p>Diseños registrados</p>
+            <h3>18</h3>
+        </article>
+        <article class="stat-card">
+            <p>En proceso</p>
+            <h3>5</h3>
+        </article>
+        <article class="stat-card">
+            <p>Aprobados</p>
+            <h3>9</h3>
+        </article>
+    </section>
+
+    <section class="panel">
+        <h3>Registrar nuevo diseño</h3>
+
+        <form>
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="nombre">Nombre del diseño</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej. Dragón japonés" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="cliente">Cliente</label>
+                    <input type="text" id="cliente" name="cliente" placeholder="Nombre del cliente">
+                </div>
+
+                <div class="form-group">
+                    <label for="estilo">Estilo</label>
+                    <select id="estilo" name="estilo">
+                        <option value="">Seleccionar estilo</option>
+                        <option>Fine Line</option>
+                        <option>Blackwork</option>
+                        <option>Realismo</option>
+                        <option>Lettering</option>
+                        <option>Tradicional</option>
+                        <option>Geométrico</option>
+                        <option>Otro</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="zona">Zona del cuerpo</label>
+                    <input type="text" id="zona" name="zona" placeholder="Antebrazo, espalda...">
+                </div>
+
+                <div class="form-group">
+                    <label for="tamano">Tamaño aproximado</label>
+                    <input type="text" id="tamano" name="tamano" placeholder="Ej. 12 cm">
+                </div>
+
+                <div class="form-group">
+                    <label for="estado">Estado</label>
+                    <select id="estado" name="estado">
+                        <option>Pendiente</option>
+                        <option>En proceso</option>
+                        <option>Aprobado</option>
+                        <option>Terminado</option>
+                    </select>
+                </div>
+
+                <div class="form-group form-full">
+                    <label for="referencia">Imagen de referencia</label>
+                    <input type="file" id="referencia" name="referencia" accept="image/*">
+                </div>
+
+                <div class="form-group form-full">
+                    <label for="descripcion">Descripción del diseño</label>
+                    <textarea id="descripcion" name="descripcion" rows="4" placeholder="Describe los detalles del tatuaje"></textarea>
+                </div>
+            </div>
+
+            <br>
+            <button type="submit" class="btn btn-principal">Guardar diseño</button>
+        </form>
+    </section>
+
+    <section class="page-header">
+        <h2>Diseños registrados</h2>
+        <p>Consulta el estado de tus proyectos.</p>
+    </section>
+
+    <section class="design-grid">
+
+        <article class="design-card">
+<div class="design-image">
+    <img src="imagenes/Dragón japonés.jpg"
+         alt="Diseño de dragón japonés">
+</div>
+            <div class="design-content">
+                <span class="estado estado-pendiente">Pendiente</span>
+                <h3>Dragón japonés</h3>
+                <p>Cliente: Juan Pérez</p>
+                <p>Estilo: Blackwork</p>
+                <p>Zona: Antebrazo</p>
+                <button type="button" class="btn-small">Ver detalles</button>
+            </div>
+        </article>
+
+        <article class="design-card">
+<div class="design-image">
+    <img src="imagenes/Lettering personalizado.jpeg"
+         alt="Diseño Lettering personalizado">
+</div>
+            <div class="design-content">
+                <span class="estado estado-confirmada">Aprobado</span>
+                <h3>Lettering personalizado</h3>
+                <p>Cliente: Laura Gómez</p>
+                <p>Estilo: Lettering</p>
+                <p>Zona: Costillas</p>
+                <button type="button" class="btn-small">Ver detalles</button>
+            </div>
+        </article>
+
+        <article class="design-card">
+<div class="design-image">
+    <img src="imagenes/Retrato de mascota.jpeg"
+         alt="Diseño de retrato de mascota">
+</div>
+            <div class="design-content">
+                <span class="estado estado-realizada">Terminado</span>
+                <h3>Retrato de mascota</h3>
+                <p>Cliente: Andrés Rojas</p>
+                <p>Estilo: Realismo</p>
+                <p>Zona: Pantorrilla</p>
+                <button type="button" class="btn-small">Ver detalles</button>
+            </div>
+        </article>
+
+    </section>
+</main>
+
+<footer class="footer">
+    <h3>TattooManager</h3>
+    <p>© 2026 TattooManager</p>
+</footer>
+
+</body>
+</html>
