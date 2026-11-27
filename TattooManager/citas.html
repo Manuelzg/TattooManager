@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citas | TattooManager</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>TattooManager</h1>
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="clientes.html">Clientes</a>
+        <a href="citas.html">Citas</a>
+        <a href="diseños.html">Diseños</a>
+    </nav>
+    <a href="index.html" class="btn btn-outline">Salir</a>
+</header>
+
+<main>
+    <section class="page-header">
+        <h2>Agenda de citas</h2>
+        <p>Planifica tus sesiones y lleva el control de tu agenda.</p>
+    </section>
+
+    <section class="stats-grid">
+        <article class="stat-card">
+            <p>Citas programadas</p>
+            <h3>12</h3>
+        </article>
+        <article class="stat-card">
+            <p>Por confirmar</p>
+            <h3>4</h3>
+        </article>
+        <article class="stat-card">
+            <p>Sesiones realizadas</p>
+            <h3>8</h3>
+        </article>
+    </section>
+
+    <section class="panel">
+        <h3>Agendar nueva sesión</h3>
+
+        <form>
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="cliente">Nombre del cliente</label>
+                    <input type="text" id="cliente" name="cliente" placeholder="Nombre completo" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="diseno">Diseño del tatuaje</label>
+                    <input type="text" id="diseno" name="diseno" placeholder="Nombre del diseño">
+                </div>
+
+                <div class="form-group">
+                    <label for="fecha">Fecha de la cita</label>
+                    <input type="date" id="fecha" name="fecha" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="hora">Hora</label>
+                    <input type="time" id="hora" name="hora" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="zona">Zona del cuerpo</label>
+                    <input type="text" id="zona" name="zona" placeholder="Antebrazo, espalda...">
+                </div>
+
+                <div class="form-group">
+                    <label for="precio">Precio estimado (COP)</label>
+                    <input type="number" id="precio" name="precio" min="0" placeholder="150000">
+                </div>
+
+                <div class="form-group">
+                    <label for="anticipo">Anticipo (COP)</label>
+                    <input type="number" id="anticipo" name="anticipo" min="0" placeholder="50000">
+                </div>
+
+                <div class="form-group">
+                    <label for="estado">Estado de la cita</label>
+                    <select id="estado" name="estado">
+                        <option value="pendiente">Pendiente</option>
+                        <option value="confirmada">Confirmada</option>
+                        <option value="realizada">Realizada</option>
+                        <option value="cancelada">Cancelada</option>
+                    </select>
+                </div>
+
+                <div class="form-group form-full">
+                    <label for="notas">Notas de la sesión</label>
+                    <textarea id="notas" name="notas" rows="4" placeholder="Detalles importantes de la cita"></textarea>
+                </div>
+            </div>
+
+            <br>
+            <button type="submit" class="btn btn-principal">Agendar cita</button>
+        </form>
+    </section>
+
+    <section class="panel">
+        <h3>Próximas sesiones</h3>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Cliente</th>
+                        <th>Diseño</th>
+                        <th>Fecha</th>
+                        <th>Hora</th>
+                        <th>Estado</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Juan Pérez</td>
+                        <td>Dragón japonés</td>
+                        <td>25/11/2026</td>
+                        <td>10:00</td>
+                        <td><span class="estado estado-confirmada">Confirmada</span></td>
+                        <td><button type="button" class="btn-small">Editar</button></td>
+                    </tr>
+                    <tr>
+                        <td>Laura Gómez</td>
+                        <td>Lettering</td>
+                        <td>26/11/2026</td>
+                        <td>14:30</td>
+                        <td><span class="estado estado-pendiente">Pendiente</span></td>
+                        <td><button type="button" class="btn-small">Editar</button></td>
+                    </tr>
+                    <tr>
+                        <td>Andrés Rojas</td>
+                        <td>Retrato</td>
+                        <td>27/11/2026</td>
+                        <td>09:00</td>
+                        <td><span class="estado estado-realizada">Realizada</span></td>
+                        <td><button type="button" class="btn-small">Ver</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <h3>TattooManager</h3>
+    <p>© 2026 TattooManager</p>
+</footer>
+
+</body>
+</html>

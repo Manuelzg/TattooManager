@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clientes | TattooManager</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>TattooManager</h1>
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="clientes.html">Clientes</a>
+        <a href="citas.html">Citas</a>
+        <a href="diseños.html">Diseños</a>
+    </nav>
+    <a href="index.html" class="btn btn-outline">Salir</a>
+</header>
+
+<main>
+    <section class="page-header">
+        <h2>Gestión de clientes</h2>
+        <p>Consulta, registra y organiza la información de tus clientes.</p>
+    </section>
+
+    <section class="stats-grid">
+        <article class="stat-card">
+            <p>Total de clientes</p>
+            <h3>24</h3>
+        </article>
+        <article class="stat-card">
+            <p>Nuevos este mes</p>
+            <h3>6</h3>
+        </article>
+        <article class="stat-card">
+            <p>Clientes frecuentes</p>
+            <h3>12</h3>
+        </article>
+    </section>
+
+    <section class="panel">
+        <h3>Registrar cliente</h3>
+
+        <form>
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Nombre del cliente" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telefono">Teléfono</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="300 000 0000" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="correo">Correo electrónico</label>
+                    <input type="email" id="correo" name="correo" placeholder="correo@email.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="instagram">Instagram</label>
+                    <input type="text" id="instagram" name="instagram" placeholder="@usuario">
+                </div>
+
+                <div class="form-group">
+                    <label for="fecha">Fecha de nacimiento</label>
+                    <input type="date" id="fecha" name="fecha">
+                </div>
+
+                <div class="form-group">
+                    <label for="preferencia">Estilo preferido</label>
+                    <select id="preferencia" name="preferencia">
+                        <option value="">Seleccionar estilo</option>
+                        <option>Fine Line</option>
+                        <option>Blackwork</option>
+                        <option>Realismo</option>
+                        <option>Lettering</option>
+                        <option>Tradicional</option>
+                        <option>Otro</option>
+                    </select>
+                </div>
+
+                <div class="form-group form-full">
+                    <label for="observaciones">Observaciones</label>
+                    <textarea id="observaciones" name="observaciones" rows="4" placeholder="Información adicional del cliente"></textarea>
+                </div>
+            </div>
+
+            <br>
+            <button type="submit" class="btn btn-principal">Guardar cliente</button>
+        </form>
+    </section>
+
+    <section class="panel">
+        <h3>Directorio de clientes</h3>
+
+        <div class="search-bar">
+            <input type="search" placeholder="Buscar por nombre o teléfono">
+            <button type="button" class="btn btn-principal">Buscar</button>
+        </div>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Cliente</th>
+                        <th>Teléfono</th>
+                        <th>Instagram</th>
+                        <th>Estilo</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Juan Pérez</td>
+                        <td>3001234567</td>
+                        <td>@juanperez</td>
+                        <td>Blackwork</td>
+                        <td class="actions">
+                            <button type="button" class="btn-small">Ver</button>
+                            <button type="button" class="btn-small">Editar</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Laura Gómez</td>
+                        <td>3107654321</td>
+                        <td>@lauragomez</td>
+                        <td>Fine Line</td>
+                        <td class="actions">
+                            <button type="button" class="btn-small">Ver</button>
+                            <button type="button" class="btn-small">Editar</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Andrés Rojas</td>
+                        <td>3204567890</td>
+                        <td>@andresr</td>
+                        <td>Realismo</td>
+                        <td class="actions">
+                            <button type="button" class="btn-small">Ver</button>
+                            <button type="button" class="btn-small">Editar</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <h3>TattooManager</h3>
+    <p>© 2026 TattooManager</p>
+</footer>
+
+</body>
+</html>

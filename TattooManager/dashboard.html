@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | TattooManager</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>TattooManager</h1>
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="clientes.html">Clientes</a>
+        <a href="citas.html">Citas</a>
+        <a href="diseños.html">Diseños</a>
+    </nav>
+    <a href="index.html" class="btn btn-outline">Cerrar sesión</a>
+</header>
+
+<main>
+    <section class="page-header">
+        <h2>Panel de control</h2>
+        <p>Bienvenido. Aquí tienes el resumen de tu actividad.</p>
+    </section>
+
+    <section class="stats-grid">
+        <article class="stat-card">
+            <p>Citas de hoy</p>
+            <h3>3</h3>
+            <p>Sesiones programadas</p>
+        </article>
+
+        <article class="stat-card">
+            <p>Clientes registrados</p>
+            <h3>24</h3>
+            <p>Personas en tu agenda</p>
+        </article>
+
+        <article class="stat-card">
+            <p>Diseños pendientes</p>
+            <h3>5</h3>
+            <p>Proyectos por revisar</p>
+        </article>
+    </section>
+
+    <section class="panel">
+        <h3>Accesos rápidos</h3>
+        <div class="actions">
+            <a href="clientes.html" class="btn btn-principal">+ Nuevo cliente</a>
+            <a href="citas.html" class="btn btn-outline">Agendar cita</a>
+            <a href="diseños.html" class="btn btn-outline">Registrar diseño</a>
+        </div>
+    </section>
+
+    <section class="panel">
+        <h3>Próximas citas</h3>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Cliente</th>
+                        <th>Fecha</th>
+                        <th>Hora</th>
+                        <th>Zona</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Juan Pérez</td>
+                        <td>25/11/2026</td>
+                        <td>10:00</td>
+                        <td>Antebrazo</td>
+                        <td><span class="estado estado-confirmada">Confirmada</span></td>
+                    </tr>
+                    <tr>
+                        <td>Laura Gómez</td>
+                        <td>26/11/2026</td>
+                        <td>14:30</td>
+                        <td>Espalda</td>
+                        <td><span class="estado estado-pendiente">Pendiente</span></td>
+                    </tr>
+                    <tr>
+                        <td>Andrés Rojas</td>
+                        <td>27/11/2026</td>
+                        <td>09:00</td>
+                        <td>Pantorrilla</td>
+                        <td><span class="estado estado-confirmada">Confirmada</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="panel">
+        <h3>Actividad reciente</h3>
+        <p>• Se registró un nuevo cliente.</p>
+        <p>• Se agregó un diseño de lettering.</p>
+        <p>• Se confirmó una cita para esta semana.</p>
+    </section>
+</main>
+
+<footer class="footer">
+    <h3>TattooManager</h3>
+    <p>Organiza tu estudio, enfócate en tatuar.</p>
+    <p>© 2026 TattooManager</p>
+</footer>
+
+</body>
+</html>
